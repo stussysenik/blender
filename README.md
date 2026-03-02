@@ -1,3 +1,7 @@
+> **Fork** — [![Last Commit](https://img.shields.io/github/last-commit/stussysenik/blender?style=flat-square)]()
+
+---
+
 <!--
 Keep this document short & concise,
 linking to external resources instead of including content in-line.
